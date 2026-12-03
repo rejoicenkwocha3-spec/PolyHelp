@@ -1,0 +1,3 @@
+import Nav from "@/components/Nav"; import Footer from "@/components/Footer";
+export const metadata = { title: "About — PolyHelp" };
+export default function About() { return (<main className="bg-ink"><Nav /><section className="grid-bg px-6 pb-24 pt-44"><div className="mx-auto max-w-[1180px]"><h1 className="h-display max-w-4xl text-[clamp(2.4rem,6vw,5rem)]">We build AI that does the work of customer service</h1><p className="mt-6 max-w-2xl text-xl text-white/65">PolyHelp brings people and AI agents together so every customer gets a fast, accurate answer on chat, email or voice.</p></div></section><Footer /></main>); }

@@ -1,0 +1,3 @@
+import Nav from "@/components/Nav"; import Footer from "@/components/Footer";
+export const metadata = { title: "Contact — PolyHelp" };
+export default function Contact() { return (<main className="bg-ink"><Nav /><section className="grid-bg px-6 pb-24 pt-44"><div className="mx-auto max-w-[1180px]"><h1 className="h-display text-[clamp(2.4rem,6vw,5rem)]">Talk to our team</h1><p className="mt-6 max-w-xl text-xl text-white/65">Questions about plans or rollout? Create an account and use the in-app help, or reach us at the contact address shown in your dashboard once configured.</p></div></section><Footer /></main>); }
